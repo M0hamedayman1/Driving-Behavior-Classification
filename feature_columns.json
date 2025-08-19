@@ -1,0 +1,11 @@
+{
+  "feature_cols": [
+    "AccX",
+    "AccY",
+    "AccZ",
+    "GyroX",
+    "GyroY",
+    "GyroZ",
+    "Timestamp"
+  ]
+}
